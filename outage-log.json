@@ -195,7 +195,7 @@
     ]
   },
   "claude": {
-    "lastIndicator": "minor",
+    "lastIndicator": "none",
     "incidents": [
       {
         "start": "2026-08-04T06:16:58.601Z",
@@ -309,7 +309,7 @@
       },
       {
         "start": "2026-11-24T00:21:49.064Z",
-        "end": null,
+        "end": "2026-11-30T23:23:14.137Z",
         "indicator": "minor"
       }
     ]
@@ -328,7 +328,7 @@
     "incidents": []
   },
   "grok": {
-    "lastGuid": "ps_502521fc26eb22b9",
+    "lastGuid": "ps_5cb862f6c27e93ae",
     "incidents": [
       {
         "start": "2026-08-03T11:00:19.342Z",
@@ -493,6 +493,11 @@
       {
         "start": "2026-11-27T23:26:23.174Z",
         "end": "2026-11-27T23:26:23.174Z",
+        "note": "RSS update detected (imprecise)"
+      },
+      {
+        "start": "2026-11-30T23:23:15.096Z",
+        "end": "2026-11-30T23:23:15.096Z",
         "note": "RSS update detected (imprecise)"
       }
     ]
