@@ -1,6 +1,6 @@
 {
   "chatgpt": {
-    "lastIndicator": "none",
+    "lastIndicator": "minor",
     "incidents": [
       {
         "start": "2026-08-04T13:14:53.546Z",
@@ -191,6 +191,11 @@
         "start": "2026-11-25T13:33:31.478Z",
         "end": "2026-11-26T14:28:36.542Z",
         "indicator": "minor"
+      },
+      {
+        "start": "2026-12-04T23:53:43.163Z",
+        "end": null,
+        "indicator": "minor"
       }
     ]
   },
@@ -328,7 +333,7 @@
     "incidents": []
   },
   "grok": {
-    "lastGuid": "ps_2e4f00f2688d228a",
+    "lastGuid": "ps_28040341f6ffcd7c",
     "incidents": [
       {
         "start": "2026-08-03T11:00:19.342Z",
@@ -503,6 +508,11 @@
       {
         "start": "2026-12-04T08:13:49.894Z",
         "end": "2026-12-04T08:13:49.894Z",
+        "note": "RSS update detected (imprecise)"
+      },
+      {
+        "start": "2026-12-04T23:53:44.752Z",
+        "end": "2026-12-04T23:53:44.752Z",
         "note": "RSS update detected (imprecise)"
       }
     ]
