@@ -333,7 +333,7 @@
     "incidents": []
   },
   "grok": {
-    "lastGuid": "ps_cd4d9d35290c3267",
+    "lastGuid": "ps_b8d31b3ae0d081ee",
     "incidents": [
       {
         "start": "2026-08-03T11:00:19.342Z",
@@ -518,6 +518,11 @@
       {
         "start": "2026-12-05T14:43:50.744Z",
         "end": "2026-12-05T14:43:50.744Z",
+        "note": "RSS update detected (imprecise)"
+      },
+      {
+        "start": "2026-12-07T10:53:34.827Z",
+        "end": "2026-12-07T10:53:34.827Z",
         "note": "RSS update detected (imprecise)"
       }
     ]
