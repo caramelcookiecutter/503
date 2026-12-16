@@ -1,6 +1,6 @@
 {
   "chatgpt": {
-    "lastIndicator": "minor",
+    "lastIndicator": "none",
     "incidents": [
       {
         "start": "2026-08-04T13:14:53.546Z",
@@ -204,7 +204,7 @@
       },
       {
         "start": "2026-12-14T06:36:46.506Z",
-        "end": null,
+        "end": "2026-12-16T09:50:21.601Z",
         "indicator": "minor"
       }
     ]
