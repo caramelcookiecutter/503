@@ -210,7 +210,7 @@
     ]
   },
   "claude": {
-    "lastIndicator": "none",
+    "lastIndicator": "minor",
     "incidents": [
       {
         "start": "2026-08-04T06:16:58.601Z",
@@ -325,6 +325,11 @@
       {
         "start": "2026-11-24T00:21:49.064Z",
         "end": "2026-11-30T23:23:14.137Z",
+        "indicator": "minor"
+      },
+      {
+        "start": "2026-12-19T20:31:11.423Z",
+        "end": null,
         "indicator": "minor"
       }
     ]
